@@ -1,3 +1,1 @@
-# flutter_todo_list
-
-A new Flutter project.
+## แอป To-Do List ที่เก็บข้อมูลลงเครื่อง
